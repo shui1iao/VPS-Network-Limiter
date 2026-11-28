@@ -1,5 +1,9 @@
 # VPS Network Limiter
 
+[![Release](https://img.shields.io/github/v/release/shui1iao/VPS-Network-Limiter?style=flat-square&color=2563eb)](https://github.com/shui1iao/VPS-Network-Limiter/releases/latest)
+[![Shell](https://img.shields.io/badge/Shell-Bash%204+-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)](vps-network-limiter.sh)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20(systemd)-1e293b?style=flat-square&logo=linux&logoColor=white)](#系统要求)
+
 [简体中文](README.md) | [English](README.en.md)
 
 一个用于 Linux VPS 的交互式双向网卡限速脚本。只需输入一个 Mbps 数字，脚本会把同一速率应用到上传和下载，并通过 systemd 在重启后自动恢复。
